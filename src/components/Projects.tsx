@@ -92,9 +92,10 @@ function ProjectVisual({ p, index }: { p: Project; index: number }) {
   return (
     <figure
       {...hoverHandlers}
-      className="project-visual relative aspect-video w-full overflow-hidden rounded-2xl"
+      className="project-visual relative w-full overflow-hidden rounded-2xl"
       style={{ border: `1px solid ${color.cardBorder}`, background: '#1A1028' }}
     >
+      <div className="relative aspect-video w-full overflow-hidden">
       <SafeImage
         src={p.image}
         jpgFallback
@@ -125,11 +126,7 @@ function ProjectVisual({ p, index }: { p: Project; index: number }) {
         </video>
       )}
 
-      <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2" style={{ background: 'linear-gradient(to top, rgba(15, 10, 26,0.92), rgba(15, 10, 26,0.4) 45%, transparent)' }} />
-      <figcaption className="pointer-events-none absolute bottom-4 left-5 right-24">
-        <span style={{ fontFamily: font, fontWeight: 700, fontSize: 'clamp(1rem, 1.8vw, 1.2rem)', color: '#fff' }}>{p.title}</span>
-        <span className="block" style={{ ...t.small, fontSize: '13px', color: 'rgba(255,255,255,0.6)' }}>{p.stack.slice(0, 4).join('  /  ')}</span>
-      </figcaption>
+
 
       {/* Preview toggle: the way to play on touch devices and for keyboard or
           reduced-motion users. On desktop it also shows the current state. */}
@@ -147,6 +144,11 @@ function ProjectVisual({ p, index }: { p: Project; index: number }) {
           {wanted ? 'Pause' : 'Preview'}
         </button>
       )}
+      </div>
+      <figcaption className="relative block px-5 py-4">
+        <span style={{ fontFamily: font, fontWeight: 700, fontSize: 'clamp(1rem, 1.8vw, 1.2rem)', color: '#fff' }}>{p.title}</span>
+        <span className="block" style={{ ...t.small, fontSize: '13px', color: 'rgba(255,255,255,0.6)' }}>{p.stack.slice(0, 4).join('  /  ')}</span>
+      </figcaption>
     </figure>
   )
 }

@@ -9,13 +9,13 @@
 export const config = {
   name: 'Maria Batool',
   monogram: 'MB',
-  title: 'Cybersecurity & AI Engineer',
+  title: 'AI & Full-Stack Engineer',
   // Gradient line under the name (her one-line tagline).
   tagline: 'Cybersecurity research, explainable AI and secure full-stack engineering.',
-  location: 'Aberdeen, UK',
-  workModes: 'Remote worldwide',
+  location: 'United Kingdom',
+  workModes: '',
 
-  email: 'mariabatool869@gmail.com',
+  email: 'maria7batool@gmail.com',
   // SWAP: Calendly link. While empty ("email only"), booking buttons open an email.
   bookingUrl: '',
   // SWAP: Maria's CV PDF → /public/cv/Maria-Batool-CV.pdf, then set this to that path.
@@ -41,7 +41,7 @@ export const config = {
   portrait: '/images/portrait',
 
   // Shown in the footer. Update whenever the content changes.
-  lastUpdated: 'November 2026',
+  lastUpdated: 'December 2026',
 
   socials: {
     linkedin: 'https://www.linkedin.com/in/mariabatool7/',
@@ -127,7 +127,7 @@ export const projects: Project[] = [
       'All 10 supporting PCAP/CSV evidence hashes verified (SHA-256)',
       'Offline ML experiments with Random Forest, LightGBM and SHAP explanations',
       'Authenticated analyst console with separately collected real-network telemetry',
-      'Published technical manuscript, open-source code and citable Zenodo release',
+      'Prepublication technical manuscript, open-source code and citable Zenodo release',
     ],
     stack: ['Python', 'Flask', 'Scapy', 'Scikit-learn', 'LightGBM', 'SHAP', 'Network Flow Analysis'],
     liveUrl: 'https://github.com/mariabatool869-star/nova_shield',
@@ -135,15 +135,15 @@ export const projects: Project[] = [
   },
   {
     id: 'a2m-tax-count',
-    title: 'A²M Tax Count — AI Tax Assistant with Citation-Backed RAG',
+    title: 'A³M Tax Count — AI Tax Assistant with Citation-Backed RAG',
     client: 'Personal project · Sole developer',
     image: '/images/projects/a2m-tax-count',
     metrics: [
-      { value: 300, suffix: '+', label: 'HMRC sections indexed, every answer cited' },
+      { value: 300, suffix: '+', label: 'HMRC sections indexed' },
       { value: null, text: 'Live', label: 'In production with auth, billing and credits' },
       { value: null, text: 'VAT', label: 'Real-time financial and VAT dashboard' },
     ],
-    summary: 'Built an AI tax assistant from scratch that answers real UK tax questions with HMRC-aligned, citation-backed responses rather than generic advice. Built a real-time financial control panel to track income, expenses, profit, and estimated tax, plus a receipt-upload expense tracker with automatic categorisation and VAT tracking. Engineered a production RAG pipeline over 300+ HMRC sections using Cohere embeddings and Pinecone semantic search, with Groq powering ultra-fast LLM responses and LangGraph orchestrating multi-step agentic reasoning. Solved the harder problem of trustworthy RAG — ensuring every AI answer cites its source. Deployed a hybrid architecture: Next.js frontend on Vercel alongside Python microservices on Railway, with authentication, billing, and credits handled end-to-end.',
+    summary: 'Built an AI tax assistant from scratch that answers real UK tax questions with HMRC-aligned, citation-backed responses rather than generic advice. Built a real-time financial control panel to track income, expenses, profit, and estimated tax, plus a receipt-upload expense tracker with automatic categorisation and VAT tracking. Engineered a production RAG pipeline over 300+ HMRC sections using Cohere embeddings and Pinecone semantic search, with Groq powering ultra-fast LLM responses and LangGraph orchestrating multi-step agentic reasoning. Solved the harder problem of trustworthy RAG — providing source citations for generated responses. Deployed a hybrid architecture: Next.js frontend on Vercel alongside Python microservices on Railway, with authentication, billing, and credits handled end-to-end.',
     how: [
       '300+ HMRC sections indexed with citation verification',
       'Real-time financial dashboard with VAT tracking',
@@ -319,23 +319,23 @@ export type WorkItem = {
 // SWAP: card images from the Gemini Imagen prompts → /public/images/work/<slug>.webp, .jpg and -lg.webp
 export const allProjects: WorkItem[] = [
   { title: 'NovaShield — Explainable AI Intrusion Detection', image: '/images/work/novashield', url: 'https://github.com/mariabatool869-star/nova_shield', featured: true, category: 'security', description: 'Open-source research: 468/468 flow-feature comparisons matched; SHAP + analyst SOC Console', tech: ['Python', 'Flask', 'LightGBM', 'SHAP', 'Network Security'] },
-  { title: 'A²M Tax Count', image: '/images/work/a2m-tax-count', url: 'https://a3-m-lab.vercel.app', featured: true, category: 'ai', description: 'Citation-backed AI tax assistant with RAG', tech: ['Next.js', 'FastAPI', 'Cohere', 'Pinecone', 'Groq', 'LangGraph'] },
+  { title: 'A³M Tax Count', image: '/images/work/a2m-tax-count', url: 'https://a3-m-lab.vercel.app', featured: true, category: 'ai', description: 'Citation-backed AI tax assistant with RAG', tech: ['Next.js', 'FastAPI', 'Cohere', 'Pinecone', 'Groq', 'LangGraph'] },
   { title: 'Job Finder AI Agent', image: '/images/work/job-finder-agent', url: 'https://github.com/mariabatool869-star/upwork-proposal-agent', featured: true, category: 'ai', description: 'Job-alert automation with Gemini', tech: ['Python', 'Gmail API', 'Gemini', 'Sheets', 'Slack'] },
   { title: 'Multi-Portal Domain Platform', image: '/images/work/multi-portal-platform', featured: true, category: 'enterprise', description: '29+ route multi-portal with Stripe + OpenSRS', tech: ['Next.js 16', 'React 19', 'PostgreSQL', 'Prisma'] },
   { title: 'Automated Resume Screener', image: '/images/work/resume-screener', url: 'https://github.com/mariabatool869-star', featured: true, category: 'ai', description: 'AI candidate screening', tech: ['Python', 'Gemini', 'PyPDF2', 'docx2txt'] },
   { title: 'Smart Contract Vulnerability Detector', image: '/images/work/smart-contract-detector', featured: true, category: 'ai', description: 'AI-assisted Solidity security analysis', tech: ['Python', 'OpenAI API', 'Web3.py', 'Solidity'] },
   { title: 'SOC IOC Hunter', image: '/images/work/soc-ioc-hunter', featured: true, category: 'security', description: 'IP reputation checks', tech: ['Python', 'AbuseIPDB API'] },
-  { title: 'DNS Threat Hunter', image: '/images/work/dns-threat-hunter', featured: true, category: 'security', description: 'Malicious domain detection across 70+ AV engines', tech: ['Python', 'VirusTotal API'] },
+  { title: 'DNS Threat Hunter', image: '/images/work/dns-threat-hunter', featured: true, category: 'security', description: 'Domain reputation enrichment using VirusTotal', tech: ['Python', 'VirusTotal API'] },
   { title: 'Gmail Cleaner Pro', image: '/images/work/gmail-cleaner', featured: true, category: 'security', description: 'Bulk email cleanup with OAuth2', tech: ['Python', 'Gmail API', 'Tkinter', 'OAuth2'] },
 ]
 
 /** "Ask about Maria" widget: five pre-written answers, used exactly as supplied. */
 export const askQA: { q: string; a: string }[] = [
   { q: "What's Maria's strongest skill?", a: 'Combining cybersecurity research, Python automation and full-stack AI engineering, with a focus on explainability, validation and secure design.' },
-  { q: 'What AI projects has she built?', a: 'NovaShield (explainable intrusion detection research), A²M Tax Count (citation-backed AI tax assistant), Job Finder AI Agent, Automated Resume Screener and other Python automation tools.' },
+  { q: 'What AI projects has she built?', a: 'NovaShield (explainable intrusion detection research), A³M Tax Count (citation-backed AI tax assistant), Job Finder AI Agent, Automated Resume Screener and other Python automation tools.' },
   { q: 'Is she available for work?', a: 'Maria is exploring cybersecurity, security automation, Python, AI engineering and full-stack opportunities. Reach her directly through the contact section.' },
   { q: 'What degrees does she hold?', a: 'MSc Cyber Security (Robert Gordon University), MS Computer Science (NCBA&E) and Master in Technology (University of Gujrat).' },
-  { q: 'How can I contact her?', a: 'Email: mariabatool869@gmail.com or LinkedIn: linkedin.com/in/mariabatool7' },
+  { q: 'How can I contact her?', a: 'Email: maria7batool@gmail.com or LinkedIn: linkedin.com/in/mariabatool7' },
 ]
 
 /** Section headings and short copy (kept here so each client is a content swap). */
